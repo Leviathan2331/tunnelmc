@@ -1,0 +1,309 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.TunnelMC-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/sources",
+      "importPath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/BackupManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/PlayitManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ServerManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "TunnelMC",
+      "moduleOutputPath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/Modules/TunnelMC.swiftmodule",
+      "objects" : [
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.swift.o",
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.swift.o",
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.swift.o",
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.swift.o",
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "6",
+        "-serialize-diagnostics",
+        "-O",
+        "-j6",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "TunnelMC_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "tunnelmc"
+      ],
+      "outputFileMapPath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/Modules/TunnelMC.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/App.swift",
+        "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/BackupManager.swift",
+        "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ContentView.swift",
+        "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/PlayitManager.swift",
+        "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ServerManager.swift"
+      ],
+      "tempsPath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "TunnelMC" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TunnelMC",
+      "-package-name",
+      "tunnelmc",
+      "-c",
+      "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/App.swift",
+      "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/BackupManager.swift",
+      "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ContentView.swift",
+      "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/PlayitManager.swift",
+      "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ServerManager.swift",
+      "-I",
+      "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "6",
+      "-serialize-diagnostics",
+      "-O",
+      "-j6",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "TunnelMC_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "tunnelmc",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "TunnelMC" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/BackupManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/PlayitManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ServerManager.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/sources"
+    },
+    "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.product/Objects.LinkFileList"
+    },
+    "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

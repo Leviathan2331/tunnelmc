@@ -1,0 +1,37 @@
+{
+  "": {
+    "dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/TunnelMC.d",
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/TunnelMC.o",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/primary.swiftdeps"
+  },
+  "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/App.swift": {
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.swift.o",
+    "swiftmodule": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App~partial.swiftmodule",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.swiftdeps",
+    "diagnostics": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/App.dia"
+  },
+  "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/BackupManager.swift": {
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.swift.o",
+    "swiftmodule": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.swiftdeps",
+    "diagnostics": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/BackupManager.dia"
+  },
+  "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ContentView.swift": {
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.swift.o",
+    "swiftmodule": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ContentView.dia"
+  },
+  "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/PlayitManager.swift": {
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.swift.o",
+    "swiftmodule": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.swiftdeps",
+    "diagnostics": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/PlayitManager.dia"
+  },
+  "/Users/levi/Downloads/TunnelMC/Sources/TunnelMC/ServerManager.swift": {
+    "object": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.swift.o",
+    "swiftmodule": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.swiftdeps",
+    "diagnostics": "/Users/levi/Downloads/TunnelMC/.build/arm64-apple-macosx/release/TunnelMC.build/ServerManager.dia"
+  }
+}
